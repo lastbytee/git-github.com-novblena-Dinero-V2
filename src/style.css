@@ -1,108 +1,63 @@
-
- 
-*{
-    
+/* Base styles */
+* {
     box-sizing: border-box;
     list-style: none;
-    text-decoration: none !important;
-  
-
+    text-decoration: none;
 }
 
-.nav-item{
-    font-family: pacifico;
-    font-size: 2rem; 
-    font-weight: 700;
-
-}
-
-.nav-link{
-    color: aliceblue!important;
-    opacity: .8;
-    
-}
-.nav-link:hover{
-    background: black;
-    color: aqua !important;
-    border-radius: 8px;
-    box-sizing: border-box;
-
-}
-
-html{
+html {
     scroll-behavior: smooth;
 }
-@media (max-width:768px){
-    iframe{
-        width: 270px;
-        height: 240px;
-        object-fit: cover;
+
+/* Animations and transitions */
+.service-card {
+    transition: transform .3s, box-shadow .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.1);
+}
+
+.social-icons a {
+    transition: color .3s;
+}
+
+.social-icons a:hover {
+    color: #0056b3;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+    .section-title {
+        font-size: 2rem;
     }
-    .form-floating input{
-        font-size: small;
-        font-weight: 400;
+
+    #home h1 {
+        font-size: 3rem;
     }
-    .form-floating label{
-        font-size: 18px;
-       
-    }
-    #skills li button{
-        font-size: 16px;
-        padding: 10px 2px;
-        font-family: sans-serif;
+}
+
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
     }
 
+    #home {
+        text-align: center;
+    }
+
+    #about .text-center {
+        margin-bottom: 30px;
+    }
 }
 
- #icon{
-    font-size: 2.4rem;
-    color:green;
-    margin-right: 20px;
-    cursor: pointer;
-    opacity: .95;
-}
-div a > p {
-    font-size: 1.4rem;
-    font-weight: 600;
-}
-.justify-content-center:hover{
-    transform: scale(1.05);
-    transition: .7s;
-}
+@media (max-width: 576px) {
+    #home h1 {
+        font-size: 2.5rem;
+    }
 
-.color{
-    background: rgb(65, 147, 243);
-   
-}
-
-#pills-profile h2{
-    color: rgb(65, 147, 243);
-    font-weight: 500;
-}
-#pills-contact h2{
-    color: rgb(65, 147, 243);
-    font-weight: 500;
-}
-
-center img{
-    border-radius: 20px;
-    object-fit: fill;
-    width: 320px;
-    margin-bottom: 20px;
-    height: 250px;
-}
-center img:hover{
-    transform: scale(1.05);
-    transition: .75s;
-}
-center   p{
-    display: none;
-}
-center .col-md-4:hover p{
-    display: block;
-}
-
-#skills button{
-    font-size:large;
-    text-align: center;
+    .service-card {
+        margin-bottom: 30px;
+    }
 }

@@ -1,0 +1,48 @@
+/* Dark mode styles */
+body.dark-mode {
+    background-color: #121212;
+    color: #fff;
+}
+
+.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+    box-shadow: 0 2px 4px rgba(255,255,255,.1);
+}
+
+.dark-mode .navbar-brand {
+    color: #fff !important;
+}
+
+.dark-mode .nav-link {
+    color: #fff !important;
+}
+
+.dark-mode .nav-link:hover {
+    color: #007bff !important;
+}
+
+.dark-mode #about {
+    background-color: #1f1f1f;
+}
+
+.dark-mode .service-card {
+    background-color: #1f1f1f;
+    box-shadow: 0 4px 8px rgba(255,255,255,.1);
+}
+
+.dark-mode #contact {
+    background-color: #1f1f1f;
+}
+
+.dark-mode .social-icons a {
+    color: #fff;
+}
+
+.dark-mode .social-icons a:hover {
+    color: #007bff;
+}
+
+.dark-mode footer {
+    background-color: #1f1f1f;
+    color: #fff;
+}
